@@ -46,6 +46,7 @@ CrossRefPorts=3
 CrossRefCrossSheets=1
 CrossRefSheetEntries=0
 CrossRefFollowFromMainSettings=1
+CurrentVariant=Initialized
 
 [Preferences]
 PrefsVaultGUID=
@@ -58,7 +59,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=0
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -66,7 +67,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=ZBYJSOQG
 
 [Document2]
 DocumentPath=Ethernet_Switch.SchDoc
@@ -75,7 +76,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=1
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -83,7 +84,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=MMORAXHA
 
 [Document3]
 DocumentPath=PCB.PcbDoc
@@ -109,7 +110,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=2
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -126,7 +127,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=3
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -134,7 +135,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=PHHWEAZF
 
 [Document6]
 DocumentPath=Sheet1.SchDoc
@@ -143,7 +144,7 @@ AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
 AnnotateSuffix=
 AnnotateScope=All
-AnnotateOrder=-1
+AnnotateOrder=4
 DoLibraryUpdate=1
 DoDatabaseUpdate=1
 ClassGenCCAutoEnabled=1
@@ -151,7 +152,38 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=AJQZQPVS
+
+[ProjectVariant1]
+UniqueId=ac44854e-dcea-47f1-802c-83d37af221da
+Description=Initialized
+AllowFabrication=0
+ParameterCount=0
+VariationCount=19
+Variation1=Designator=R9|UniqueId=\YUZXVUTW|Kind=1|AlternatePart=
+Variation2=Designator=R16|UniqueId=\TRNWYIZH|Kind=1|AlternatePart=
+Variation3=Designator=R18|UniqueId=\GDECFZPX|Kind=1|AlternatePart=
+Variation4=Designator=R11|UniqueId=\PMQPGEJV|Kind=1|AlternatePart=
+Variation5=Designator=R10|UniqueId=\LOOGRJWR|Kind=1|AlternatePart=
+Variation6=Designator=R17|UniqueId=\LNDTVPXR|Kind=1|AlternatePart=
+Variation7=Designator=R13|UniqueId=\RDLQYMFZ|Kind=1|AlternatePart=
+Variation8=Designator=R20|UniqueId=\AJBKKDFT|Kind=1|AlternatePart=
+Variation9=Designator=R15|UniqueId=\JKVPWUHJ|Kind=1|AlternatePart=
+Variation10=Designator=R22|UniqueId=\SPMFNVZP|Kind=1|AlternatePart=
+Variation11=Designator=R3|UniqueId=\NMDVQGCB|Kind=1|AlternatePart=
+Variation12=Designator=R5|UniqueId=\TJRONPXG|Kind=1|AlternatePart=
+Variation13=Designator=R4|UniqueId=\MTANPIHV|Kind=1|AlternatePart=
+Variation14=Designator=R7|UniqueId=\TAHPNRCT|Kind=1|AlternatePart=
+Variation15=Designator=R8|UniqueId=\AEUCBHBU|Kind=1|AlternatePart=
+Variation16=Designator=R1|UniqueId=\ZPWZYEIX|Kind=1|AlternatePart=
+Variation17=Designator=R6|UniqueId=\TXQHODIB|Kind=1|AlternatePart=
+Variation18=Designator=R24|UniqueId=\LHNNGJZC|Kind=1|AlternatePart=
+Variation19=Designator=R27|UniqueId=\MFLOTPXW|Kind=1|AlternatePart=
+ParamVariationCount=0
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Ethernet_Switch_V0.2\Design Rule Check - PCB.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources
