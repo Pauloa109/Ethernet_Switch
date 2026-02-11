@@ -154,6 +154,23 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=AJQZQPVS
 
+[Document7]
+DocumentPath=Ethernet_Switch_V0.2.Annotation
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
 [ProjectVariant1]
 UniqueId=ac44854e-dcea-47f1-802c-83d37af221da
 Description=Initialized
